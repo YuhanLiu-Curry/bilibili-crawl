@@ -69,9 +69,11 @@ pip install torch transformers onnxruntime
 
 ## 使用说明
 
-### 1. 配置 Cookie
+### 1. 配置 Cookie（必做）
 
 在 `bilibili_post_crawler.py`（或 `bilibili_comment_crawler.py`）中找到 `cookies` 字典，替换为**你自己 B站账号**的登录 Cookie。**必须设置正确的 Cookie**，否则 B站 API 会返回错误。
+
+> ⚠️ **重要**：仓库中自带的 Cookie 是已经过期的示例数据，无法直接使用。运行爬虫前务必替换为你自己的 Cookie。
 
 关键字段：`SESSDATA`、`bili_jct`、`DedeUserID`。
 
