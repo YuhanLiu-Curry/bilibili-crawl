@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Data files (generated)
+data/*.csv
+
+# Logs
+logs/
+
+# Ignore generated .txt files (logs, etc.)
+*.txt
+!requirements.txt
+!dict/*.txt
+
+# Figures (generated)
+figures/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+venv/
+.venv/
